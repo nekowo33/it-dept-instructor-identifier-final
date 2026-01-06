@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>View Professors - UEP IT Department</title>
+    <link rel="stylesheet" href="assets/css/main.css">
+    <link rel="stylesheet" href="assets/css/public.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="uep-header">
+        <div class="header-logo">
+            <img src="assets/images/uep-logo.png" alt="UEP Logo">
+        </div>
+        <nav class="nav-links">
+            <a href="index.html">HOME</a>
+            <a href="professors.html" class="active">VIEW PROFESSORS</a>
+            <a href="about.html">ABOUT</a>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="professors-container">
+        <div class="search-bar-container">
+            <div class="search-bar">
+                <svg class="search-icon-small" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <path d="m21 21-4.35-4.35"></path>
+                </svg>
+                <input type="text" placeholder="Search Professor" id="professorSearch">
+            </div>
+        </div>
+
+        <div class="professors-grid" id="professorsGrid">
+            <!-- Dynamic Content will be loaded here -->
+        </div>
+    </main>
+
+    <script src="assets/js/data.js"></script>
+    <script src="assets/js/public/script.js"></script>
+</body>
+</html>

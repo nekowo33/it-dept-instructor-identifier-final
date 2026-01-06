@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title id="page-title">Instructor Profile - UEP IT Dept</title>
+    <link rel="stylesheet" href="assets/css/main.css">
+    <link rel="stylesheet" href="assets/css/public.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="uep-header">
+        <div class="header-logo">
+            <img src="assets/images/uep-logo.png" alt="UEP Logo">
+        </div>
+        <nav class="nav-links">
+            <a href="index.html">HOME</a>
+            <a href="professors.html">VIEW PROFESSORS</a>
+            <a href="about.html">ABOUT</a>
+        </nav>
+    </header>
+
+    <!-- Profile Content -->
+    <main class="profile-container">
+        <div class="profile-layout">
+            <!-- Left Column -->
+            <aside class="profile-sidebar">
+                <!-- Professor Photo -->
+                <div class="profile-photo-container">
+                    <img id="profile-photo" src="assets/images/placeholders/default.png" alt="Instructor Photo" class="profile-photo">
+                    <p class="photo-label">Professor/Instructor<br>Picture</p>
+                </div>
+
+                <!-- Title -->
+                <div class="profile-title-box">
+                    <p class="title-label">Title</p>
+                    <p id="instructor-title" class="title-value">Loading...</p>
+                </div>
+
+                <!-- Notify Form -->
+                <div class="notify-box">
+                    <div class="form-group">
+                        <label for="classId">Class ID:</label>
+                        <input type="text" id="classId" name="classId">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="lastName">Last Name:</label>
+                        <input type="text" id="lastName" name="lastName">
+                    </div>
+
+                    <button type="button" id="btn-notify" class="btn-notify">Notify Teacher</button>
+                </div>
+            </aside>
+
+            <!-- Right Column -->
+            <div class="profile-main">
+                <!-- Header Info -->
+                <div class="profile-header">
+                    <h1 id="instructor-name" class="profile-name">Name: Loading...</h1>
+                    <p id="instructor-dept" class="profile-dept">Department: ...</p>
+                    <p id="instructor-college" class="profile-college">College: ...</p>
+                </div>
+
+                <!-- Information Table -->
+                <table class="info-table">
+                    <thead>
+                        <tr>
+                            <th>Subject(s) Handled:</th>
+                            <th>Classes Handled (Class ID):</th>
+                            <th>Class Schedules:</th>
+                        </tr>
+                    </thead>
+                    <tbody id="schedule-table-body">
+                        <!-- Dynamic Rows will be inserted here -->
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </main>
+
+    <script src="assets/js/data.js"></script>
+    <script src="assets/js/public/profile-renderer.js"></script>
+</body>
+</html>

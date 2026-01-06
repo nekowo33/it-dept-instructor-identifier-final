@@ -1,0 +1,137 @@
+:root {
+    /* --- COLORS & GRADIENTS --- */
+    
+    --uep-blue-solid: #17376E; 
+    
+    /* The Main Header/Button Gradient  */
+    --uep-blue-gradient: linear-gradient(to bottom, #DCDEED 0%, #17376E 77%);
+    
+    /* The Yellow Accent (Solid) */
+    --uep-yellow: #FFD700;
+    
+    /* The Page Background Gradient */
+    --bg-light-gradient: linear-gradient(to bottom, #FFFFFF 0%, #DCDEED 86%);
+    
+    /* Standard Text Colors */
+    --text-dark: #111827;
+    --text-white: #FFFFFF;
+
+    /* --- LAYOUT VARIABLES --- */
+    --header-height: 100px;
+    --max-width: 1200px;
+}
+
+/* GLOBAL RESETS */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Arial', sans-serif;
+}
+
+/* BODY BACKGROUND */
+body {
+    background: var(--bg-light-gradient);
+    min-height: 100vh; 
+    background-attachment: fixed; 
+    color: var(--text-dark);
+}
+
+/* --- REUSABLE COMPONENTS --- */
+
+
+.uep-header {
+    position: relative;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 40px;
+    overflow: hidden;
+}
+
+.uep-header::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image: url('../images/bg-header.png');
+    background-size: cover;
+    background-position: center;
+    z-index: -2;
+}
+
+.uep-header::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(to right, rgba(23, 55, 110, 0.95) 0%, rgba(23, 55, 110, 0.7) 50%, rgba(23, 55, 110, 0.95) 100%);
+    z-index: -1;
+}
+
+.header-logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    color: var(--text-white);
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+.header-logo img {
+    height: 80px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: var(--uep-yellow);
+    text-decoration: none;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    letter-spacing: 0.5px;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: #FFF;
+}
+
+
+.admin-profile {
+    color: var(--uep-yellow);
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+}
+
+
+.btn-primary {
+    background: var(--uep-blue-gradient);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-weight: bold;
+    border-radius: 4px;
+}
+
+
+.btn-accent {
+    background-color: var(--uep-yellow);
+    color: var(--uep-blue-solid);
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-weight: bold;
+    border-radius: 4px;
+}
